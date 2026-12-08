@@ -1,9 +1,36 @@
 {
 	"@metadata": {
 		"authors": [
-			"Cusolotto"
+			"Cusolotto",
+			"Vajotwo"
 		]
 	},
+	"templatewizard-add-all": "Xonta tuti i paràmetri",
+	"templatewizard-cancel": "Anuła",
+	"templatewizard-default": "Predefinìo: $1",
+	"templatewizard-desc": "Un conponente de WikiEditor che fornise na prosedura guidà par inserìr i modełi",
+	"templatewizard-dialog-title": "Inserisi un modeło",
+	"templatewizard-help": "Sałvine de pì so TemplateWizard",
+	"templatewizard-help-title": "Łèxi łe pàjine de juto de TemplateWizard in MediaWiki.org",
+	"templatewizard-insert": "Inserisi",
+	"templatewizard-invalid-title": "Tìtoło mìa vàłido",
+	"templatewizard-invalid-values": "Uno o pì vałori che te ga inserìo no i corisponde a’l formato previsto. Vuto canbiarli?",
+	"templatewizard-invalid-values-edit": "Canbia modeło",
+	"templatewizard-invalid-values-insert": "Inserisi modeło",
+	"templatewizard-no-description": "No ghe xe na descrision par sto modeło.",
+	"templatewizard-no-params-with-td": "No ghe xe paràmetri definìi inte ła documentasion [$1 TemplateData] de sto modeło. Te połi inserìr el modeło sensa paràmetri.",
+	"templatewizard-no-params-without-td": "No se ga podesto determinar i paràmetri de sto modeło parché manca ła documentasion [$1 TemplateData]. Te połi inserìr el modeło sensa paràmetri.",
+	"templatewizard-no-templatedata": "Parché manca [$1 TemplateData], i paràmetri de sto modeło i xe stà xenerà automaticamente. I podaria no èsar precixi.",
+	"templatewizard-parameters-optional": "Paràmetri facoltativi",
+	"templatewizard-parameters-required": "Paràmetri obłigatori",
+	"templatewizard-parameters-suggested": "Paràmetri sujerìi",
 	"templatewizard-placeholder-default": "Predefinìo: ($1)",
-	"templatewizard-placeholder-example": "Esenpio: $1"
+	"templatewizard-placeholder-example": "Esenpio: $1",
+	"templatewizard-remove-all": "Cava tuti i paràmetri",
+	"templatewizard-search-placeholder": "Serca un modeło",
+	"templatewizard-parambutton-add-title": "Xonta el paràmetro «$1»",
+	"templatewizard-parambutton-remove-title": "Cava el paràmetro «$1»",
+	"templatewizard-parambutton-required-title": "Paràmetro obłigatorio «$1»",
+	"templatewizard-link-to-template-title": "Varda modeło",
+	"templatewizard-use": "Dòpara"
 }
