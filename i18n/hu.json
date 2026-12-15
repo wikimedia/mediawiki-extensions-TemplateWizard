@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"Bencemac",
+			"Dj",
 			"Tacsipacsi"
 		]
 	},
@@ -27,14 +28,15 @@
 	"templatewizard-placeholder-default": "Alapértelmezett: $1",
 	"templatewizard-placeholder-example": "pl. $1",
 	"templatewizard-remove-all": "Összes paraméter eltávolítása",
-	"templatewizard-remove-template": "Sablon eltávolítása?",
-	"templatewizard-remove-template-body": "Az eltávolítandó sablonban vannak általad megadott adatok. A sablon eltávolítása a megadott információkat is eltávolítja. Ez a művelet nem vonható vissza.",
-	"templatewizard-remove-template-retry": "Sablon eltávolítása",
+	"templatewizard-remove-template": "Elveted a nem mentett módosításokat?",
+	"templatewizard-remove-template-body": "Visszatérsz a kereséshez? A módosításaid elvesznek, és ez nem vonható vissza.",
+	"templatewizard-remove-template-cancel": "Szerkesztés folytatása",
+	"templatewizard-remove-template-retry": "Módosítások elvetése",
 	"templatewizard-search-placeholder": "Sablon keresése",
 	"templatewizard-parambutton-add-title": "„$1” paraméter hozzáadása",
 	"templatewizard-parambutton-remove-title": "„$1” paraméter törlése",
 	"templatewizard-parambutton-required-title": "A(z) „$1” paraméter megadása kötelező",
-	"templatewizard-remove-template-title": "Sablon eltávolítása",
+	"templatewizard-remove-template-title": "Vissza a kereséshez",
 	"templatewizard-link-to-template-title": "Sablon megtekintése",
 	"templatewizard-use": "Használat"
 }
