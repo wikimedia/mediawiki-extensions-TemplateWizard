@@ -1,5 +1,6 @@
 import Page from 'wdio-mediawiki/Page';
 import { createApiClient } from 'wdio-mediawiki/Api';
+import { dirname } from 'wdio-mediawiki/Util';
 import fs from 'fs';
 import path from 'path';
 
@@ -11,10 +12,8 @@ class CreateTemplate extends Page {
 
 	async create( testTemplateName ) {
 		const apiClient = await createApiClient();
-		/* eslint-disable no-underscore-dangle */
-		const __dirname = path.dirname( new URL( import.meta.url ).pathname );
-		const templateWikitext = fs.readFileSync( `${ path.dirname( __dirname ) }/fixtures/en.Example.wikitext` );
-		/* eslint-enable no-underscore-dangle */
+		const pageObjectsDir = dirname( import.meta.url );
+		const templateWikitext = fs.readFileSync( `${ path.dirname( pageObjectsDir ) }/fixtures/en.Example.wikitext` );
 		await apiClient.edit( `Template:${ testTemplateName }`, templateWikitext );
 	}
 
