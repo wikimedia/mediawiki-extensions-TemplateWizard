@@ -1,16 +1,36 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"templatewizard-add-all": "سارے پیرامیٹر جوڑو",
 	"templatewizard-cancel": "منسوخ",
 	"templatewizard-default": "پہلے کنوں طے تھیا ہویا:$1",
+	"templatewizard-desc": "WikiEditor دا اضافہ جیہڑا سانچہ داخل کرݨ آلا مددگار ݙیندا ہے",
 	"templatewizard-dialog-title": "سانچہ درج کرو",
+	"templatewizard-help": "TemplateWizard بارے ٻئی ڄاݨکاری گھنو",
+	"templatewizard-help-title": "MediaWiki.org تے TemplateWizard دے مدد صفحے پڑھو",
 	"templatewizard-insert": "درج کرو",
 	"templatewizard-invalid-title": "غلط عنوان",
+	"templatewizard-invalid-values": "تہاݙے ہک یا زیادہ ان پٹ متوقع فارمیٹ نال نئیں ملدے۔ کیا تساں اونکوں تبدیل کرݨا چاہندے ہو؟",
+	"templatewizard-invalid-values-edit": "سانچہ تبدیل کرو",
+	"templatewizard-invalid-values-insert": "سانچہ داخل کرو",
+	"templatewizard-no-description": "ایں سانچے دی کوئی تفصیل موجود نئیں۔",
+	"templatewizard-no-params-with-td": "ایں سانچے دی [$1 TemplateData] دستاویز وچ کوئی پیرامیٹر متعین نئیں۔ تساں سانچہ بغیر پیرامیٹراں دے داخل کر سڳدے ہو۔",
+	"templatewizard-no-params-without-td": "[$1 TemplateData] دستاویز دی غیر موجودگی پاروں ایں سانچے کیتے کوئی پیرامیٹر معلوم نئیں تھی سڳیا۔ تساں سانچہ بغیر پیرامیٹراں دے داخل کر سڳدے ہو۔",
+	"templatewizard-no-templatedata": "[$1 TemplateData] دی گمشدگی پاروں، ایں سانچے دے پیرامیٹر آپے بݨائے ڳئے ہن۔ مہربانی کر تے دھیان ݙیو جو اوہ درست نہ ہوون۔",
+	"templatewizard-parameters-optional": "اختیاری پیرامیٹر",
+	"templatewizard-parameters-required": "لوڑیندے پیرامیٹر",
+	"templatewizard-parameters-suggested": "تجویز کیتے ڳئے پیرامیٹر",
 	"templatewizard-placeholder-default": "پہلے کنوں طے تھیا ہویا:$1",
 	"templatewizard-placeholder-example": "مثال دے طور تے:$1",
+	"templatewizard-remove-all": "سارے پیرامیٹر ہٹاؤ",
+	"templatewizard-search-placeholder": "سانچہ ڳولو",
+	"templatewizard-parambutton-add-title": "پیرامیٹر '$1' جوڑو",
+	"templatewizard-parambutton-remove-title": "پیرامیٹر '$1' ہٹاؤ",
+	"templatewizard-parambutton-required-title": "لوڑیندا پیرامیٹر '$1'",
 	"templatewizard-remove-template-title": "سان٘چہ ہٹاؤ",
 	"templatewizard-link-to-template-title": "سانچہ ݙیکھو",
 	"templatewizard-use": "ورتݨ"
